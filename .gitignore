@@ -1,0 +1,20 @@
+# Data & captures
+data/captures/
+data/reports/
+*.pcap
+*.hcx
+*.cap
+*.out
+*.log
+
+# Editor files
+*.swp
+*.swo
+*~
+.DS_Store
+.idea/
+.vscode/
+
+# Build artifacts
+__pycache__/
+*.pyc
